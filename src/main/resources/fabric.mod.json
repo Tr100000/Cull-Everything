@@ -24,7 +24,7 @@
 	"accessWidener": "cull-everything.classtweaker",
 	"depends": {
 		"fabricloader": ">=0.20",
-		"minecraft": "~26.3",
+		"minecraft": ">=26",
 		"java": ">=25"
 	}
 }
